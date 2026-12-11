@@ -7,9 +7,11 @@ import (
 	"github.com/samber/lo"
 )
 
-type Claims = map[string]string
-type Permissions map[string][]Claims
-type PermissionsList map[string]struct{}
+type (
+	Claims          = map[string]string
+	Permissions     map[string][]Claims
+	PermissionsList map[string]struct{}
+)
 
 func LoadFromJSONFile(filename string) (Permissions, error) {
 	content, err := os.ReadFile(filename)
