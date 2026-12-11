@@ -52,7 +52,7 @@ func formatDuration(d time.Time) string {
 		}
 	}
 
-	minutes := (int64)(math.Floor(now.Sub(d).Minutes()))
+	minutes := int64(math.Floor(now.Sub(d).Minutes()))
 	if minutes/60 > 0 {
 		parts = append(parts, fmt.Sprintf("%dh", minutes/60))
 	}
